@@ -75,4 +75,24 @@ A medicine information platform providing details about IUPAC names, molecular f
 A real-time messaging application featuring authentication, private chats, messaging queues, and message broker integration.
 
 ### 🔹 [Local Vendors](https://github.com/MohammedHassan07/local-vendors)
-A product listing platform that helps local street vendors promote their products through a responsive mobile application with OTP
+A product listing platform that helps local street vendors promote their products through a responsive mobile application with OTP-based verification.
+
+**Technologies:** Flutter, REST APIs, Authentication.
+
+## 🏆 Achievements
+
+- **Protechnica Project Competition – 2025:** Developed the frontend for a liver disease prediction application integrated with a deep learning model.
+- **ICIMR 2025 – Paper Presenter:** Presented research titled *"Liver Disease Detection Using Deep Learning"*.
+
+## 📄 Resume
+
+📌 [View My Resume](./Mohammed_Hassan_Resume.pdf)
+
+## 🤝 Let's Connect
+
+- 💼 [LinkedIn](https://www.linkedin.com/in/mohammed-hassan-343b00215)
+- 📧 [Email](mailto:mhassancs260@gmail.com)
+
+---
+
+⭐ Thanks for visiting my profile! Feel free to explore my repositories and connect with me.
