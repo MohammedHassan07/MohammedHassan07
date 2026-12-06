@@ -1,75 +1,78 @@
-# Welcome to My GitHub Profile 👋
+# 👋 Welcome to My GitHub Profile
 
-Hello! I'm Mohammed Hassan, a passionate software developer from India. I love coding, learning new technologies, and building exciting projects!
+Hello! I'm **Mohammed Hassan**, a Software Engineer and **Agentic AI Developer** from India. I enjoy building intelligent applications, developing AI-powered solutions, and exploring emerging technologies.
+
+My interests include **Agentic AI, Multi-Agent Systems, Conversational AI, Full Stack Development, and Generative AI**.
 
 ## 🚀 About Me
 
-- Proficient in MERN Stack (MongoDB, Express.js, React.js, Node.js)  
-- Strong knowledge of JavaScript and RESTful API development  
-- Experienced with database management using MongoDB and MySQL  
-- Familiar with Machine Learning, Deep Learning, and Artificial Intelligence concepts  
-- Hands-on experience with version control using Git and GitHub  
-- Good understanding of backend frameworks and API integrations  
-- Interested in building scalable web applications and intelligent systems  
-- 📫 How to reach me: mhassancs260@gmail.conm
+- 🤖 Working on **Agentic AI and Conversational AI solutions** using Kore.ai.
+- 🧠 Hands-on experience with **Kore.ai Agent Platform V1** and a good understanding of Kore.ai Artemis and Salesforce Agentforce.
+- ⚙️ Experienced in building **multi-agent architectures**, agent orchestration, and workflow automation.
+- 💻 Strong background in **Full Stack MERN development** and REST API integrations.
+- 🔗 Experienced in enterprise system integrations using **Node.js, JavaScript, and REST APIs**.
+- 🧪 Interested in building **GenAI-powered automation and evaluation tools**.
+- 📚 Exploring **LangChain, LangGraph, RAG, and LLM-based applications**.
+- 📫 Reach me at: **[mhassancs260@gmail.com](mailto:mhassancs260@gmail.com)**
 
-## 👨‍💻 My Tech Stack
+## 👨‍💻 Tech Stack
 
-- **Languages**: JavaScript, Python, Java
-- **Frameworks & Libraries**: React, Node.js, Express.js, Pandas, Numpy, TensorFlow, Keras
-- **Databases**: MongoDB, MySQL
-- **Tools**: Docker, AWS, Git, Redis, Postman
-- **Other**: Machine Learning, Deep Learning
+### Languages
+JavaScript, TypeScript, Python, Java, Apex, SOQL, SOSL
 
-## 📂 Projects
+### Agentic AI & Conversational AI
+Kore.ai Agent Platform V1, Kore.ai Artemis, Salesforce Agentforce, Multi-Agent Systems, Agent Orchestration, Prompt Engineering, LangChain, LangGraph, RAG
 
-Here are some of the projects I’ve worked on:
+### Frameworks & Libraries
+React.js, Next.js, Node.js, Express.js, TensorFlow, Keras, Pandas, NumPy, Tailwind CSS
 
+### Databases
+MongoDB, MySQL, Redis, SQLite
 
-### [iMed](https://github.com/MohammedHassan07/iMed)
-Developed a pharmacy management application with offline functionality using React.js, Tailwind CSS, Electron, and SQLite. The system includes a comprehensive inventory management module that tracks stock levels, identifies nearly expiring medicines, and flags expired ones for removal. The project demonstrates strong skills in frontend development, local database integration, and version control using Git and GitHub.
+### Integrations & Automation
+REST APIs, Node-RED, Salesforce Integration, Workflow Automation, GenAI Evaluation
 
-### [DSCart](https://github.com/MohammedHassan07/DSCart)
-DS Cart is a cross-platform e-commerce application designed to list and manage products like food items and clothes.
-Users can browse the catalog and place orders in real time. Admins are instantly notified of new orders and can process them efficiently using a real-time dashboard.
+### Tools & Platforms
+Git, GitHub, Docker, AWS, Postman, VS Code
 
-### [Tech Blog](https://github.com/MohammedHassan07/TechBlog)
-Created a blogging platform with an MVC architecture featuring secure authentication. It includes an admin
-panel for easy management of blog posts, allowing administrators to add and delete content, and offers a
-user-friendly interface for creating and sharing articles.
+## 💼 Professional Experience
 
-### [Drug House](https://github.com/MohammedHassan07/DrugHouse)
-Created a web application to manage and display detailed information about medicines using an organized
-MVC architecture. The platform features IUPAC names, molecular formulas, structural formulas, uses, effects,
-and mechanisms of action for various drugs, enhancing user accessibility to pharmaceutical information.
+**Software Engineer – Agentic AI Developer | Pronix.ai**
 
-### [Realtime Chat App](https://github.com/MohammedHassan07/realtime-chat)
-Created a real-time chat application featuring secure authentication and authorization. It enables instant
-messaging and private chats between users, utilizing advanced real-time communication features. The
-application efficiently handles bulk messages through integrated messaging queues and a message broker,
-showcasing robust message handling capabilities.
+*December 2025 – Present*
 
-### [Local Vendors](https://github.com/MohammedHassan07/local-vendors)
-Created a product listing app with secure authentication and authorization, featuring an admin panel for
-managing vendor products, including image and price updates. Enhanced security with email OTP
-verification. The app allows users to share products from street vendors, providing a free advertising platform
-to boost visibility and sales, with a responsive mobile interface built using Flutter.
+- Developing enterprise-scale Agentic AI solutions for **HARMAN JBL (US)**.
+- Working on agent-assist and customer-facing applications across Chat, Email, and Voice channels.
+- Implementing **Supervisor-based and Adaptive multi-agent architectures**.
+- Developing conversational workflows for Bluetooth troubleshooting, warranty queries, and purchase-parts use cases.
+- Building customer-facing AI agents for order-related use cases.
+- Optimizing prompts, agent instructions, and tool invocation workflows to improve response efficiency.
+- Developing Salesforce data ingestion and synchronization workflows using Node-RED, Node.js, and REST APIs.
+- Building internal automation tools for unit testing and GenAI-powered evaluation to accelerate testing.
 
+## 📂 Featured Projects
 
-## 📄 Resume
+### 🔹 [SRE AI Agent](https://github.com/HassanPronix/SREAiAgent)
+An AI-powered SRE assistant designed to help monitor Kubernetes environments and analyze infrastructure incidents.
 
-You can view and download my resume from the link below:
-- [Download My Resume](Link to your resume)
+**Technologies:** LangChain, LangGraph, RAG, Vector Database, Next.js, Tailwind CSS, Node.js.
 
-## 🤝 Let's Connect
+### 🔹 [iMed – Pharmacy Management System](https://github.com/MohammedHassan07/iMed)
+Developed an offline-capable pharmacy management application with inventory tracking, stock monitoring, and medicine expiry management.
 
-- [LinkedIn](https://www.linkedin.com/in/mohammed-hassan-343b00215)
-- [Email](mhassancs260@gmail.com)
+**Technologies:** React.js, Tailwind CSS, Electron, SQLite.
 
-Thanks for visiting my profile! Feel free to check out my repositories and contribute!
+### 🔹 [DSCart – E-commerce Application](https://github.com/MohammedHassan07/DSCart)
+A cross-platform e-commerce application that allows users to browse products and place orders. Includes real-time order notifications and an admin dashboard.
 
+### 🔹 [Tech Blog](https://github.com/MohammedHassan07/TechBlog)
+A blogging platform built using MVC architecture with secure authentication, content management, and an admin panel.
 
-<!---
-MohammedHassan07/MohammedHassan07 is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+### 🔹 [Drug House](https://github.com/MohammedHassan07/DrugHouse)
+A medicine information platform providing details about IUPAC names, molecular formulas, structural formulas, uses, effects, and mechanisms of action.
+
+### 🔹 [Realtime Chat App](https://github.com/MohammedHassan07/realtime-chat)
+A real-time messaging application featuring authentication, private chats, messaging queues, and message broker integration.
+
+### 🔹 [Local Vendors](https://github.com/MohammedHassan07/local-vendors)
+A product listing platform that helps local street vendors promote their products through a responsive mobile application with OTP
