@@ -86,7 +86,7 @@ A product listing platform that helps local street vendors promote their product
 
 ## 📄 Resume
 
-📌 [View My Resume](./Mohammed_Hassan_Resume.pdf)
+📌 [View My Resume](./MohammedHassan_Resume.pdf)
 
 ## 🤝 Let's Connect
 
